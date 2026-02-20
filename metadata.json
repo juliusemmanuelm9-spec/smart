@@ -1,0 +1,5 @@
+{
+  "name": "SmartAttend",
+  "description": "Smart university attendance system using geofencing to ensure physical presence.",
+  "requestFramePermissions": ["geolocation"]
+}
